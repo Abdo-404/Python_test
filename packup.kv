@@ -1,0 +1,98 @@
+<gaga>
+    BoxLayout:
+        orientation: 'horizontal'
+        size: root.width,root.height
+        BoxLayout:
+            orientation: 'vertical'
+            size: root.width,root.height
+            size_hint: (0.5,1)
+            Button:
+                text: 'G-code'
+            Button:
+                text: 'Conole'
+            BoxLayout:
+                orientation: 'horizontal'
+                size: root.width,root.height
+                size_hint: (1,0.25)
+                Button:
+                    text: 'write'
+                Button:
+                    text: 'ok'
+                Button:
+                    text: 'clear'
+        BoxLayout:
+            orientation: 'vertical'
+            size: root.width,root.height
+            BoxLayout:
+                orientation: 'horizontal'
+                size: root.width,root.height
+                size_hint: (1,0.5)
+                Button:
+                    text: 'send'
+                Button:
+                    text: 'reset'      
+                Button:
+                    text: 'pause'
+                Button:
+                    text: 'open'
+            BoxLayout:
+                orientation: 'vertical'
+                size: root.width,root.height
+                size_hint: (1,0.75)
+                Button:
+                    text: 'slider'
+                Button:
+                    text: 'slider'
+                Button:
+                    text: 'slider'
+                Button:
+                    text: 'step'
+                Button:
+                    text: 'feed'
+            BoxLayout:
+                orientation: 'horizontal'
+                size: root.width,root.height
+                BoxLayout:
+                    orientation: 'vertical'
+                    size: root.width,root.height
+                    BoxLayout:
+                        orientation: 'horizontal'
+                        size: root.width,root.height
+                        size_hint: (0.5,1)
+                        pos_hint:{'center_x':0.5}
+                        Button:
+                            text: 'X+'
+                    BoxLayout:
+                        orientation: 'horizontal'
+                        size: root.width,root.height
+                        Button:
+                            text: 'Y+'
+                        Button:
+                            text: 'Y-'
+                    BoxLayout:
+                        orientation: 'horizontal'
+                        size: root.width,root.height
+                        size_hint: (0.5,1)
+                        pos_hint:{'center_x':0.5}
+                        Button:
+                            text: 'X-'
+                BoxLayout:
+                    orientation: 'vertical'
+                    size: root.width,root.height
+                    size_hint: (0.25,1)
+                    Button:
+                        text: 'Z+'
+                    Button:
+                        text: 'Z-'
+            BoxLayout:
+                orientation: 'horizontal'
+                size: root.width,root.height
+                size_hint: (1,0.5)
+                Button:
+                    text: 'X0'
+                Button:
+                    text: 'Y0'
+                Button:
+                    text: 'Z0'
+                Button:
+                    text: 'Home'
